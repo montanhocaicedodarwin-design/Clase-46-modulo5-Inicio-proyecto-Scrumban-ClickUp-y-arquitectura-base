@@ -1,0 +1,29 @@
+{
+  "name": "clase-46-modulo5-inicio-proyecto-scrumban-clickup-y-arquitectura-base",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/montanhocaicedodarwin-design/Clase-46-modulo5-Inicio-proyecto-Scrumban-ClickUp-y-arquitectura-base.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/montanhocaicedodarwin-design/Clase-46-modulo5-Inicio-proyecto-Scrumban-ClickUp-y-arquitectura-base/issues"
+  },
+  "homepage": "https://github.com/montanhocaicedodarwin-design/Clase-46-modulo5-Inicio-proyecto-Scrumban-ClickUp-y-arquitectura-base#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
