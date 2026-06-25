@@ -2,8 +2,8 @@
 
 ## Datos
 
-Nombre:
-Fecha:
+Nombre: Darwin Montaño Caicedo
+Fecha: 23/06/2026
 Clase: 47
 Rama GitHub: clase-47-derecho-peticion-plantilla
 
